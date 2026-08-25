@@ -1,0 +1,1 @@
+Arquitetura de projeto 2026/2
