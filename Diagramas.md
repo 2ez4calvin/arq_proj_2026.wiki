@@ -1,1 +1,0 @@
-Página dos Diagramas feitos.
